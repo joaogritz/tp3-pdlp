@@ -1,0 +1,30 @@
+tamanho=32 bytes
+IDs retornados: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+IDs perdidos: []
+
+tamanho=1400 bytes
+IDs retornados: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+IDs perdidos: []
+
+tamanho=8192 bytes
+IDs retornados: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+IDs perdidos: []
+
+tamanho=65507 bytes
+IDs retornados: [1, 2, 3, 4, 5, 6, 9]
+IDs perdidos: [7, 8, 10]
+
+erro ao enviar ID 1: [Errno 90] Message too long
+erro ao enviar ID 2: [Errno 90] Message too long
+erro ao enviar ID 3: [Errno 90] Message too long
+erro ao enviar ID 4: [Errno 90] Message too long
+erro ao enviar ID 5: [Errno 90] Message too long
+erro ao enviar ID 6: [Errno 90] Message too long
+erro ao enviar ID 7: [Errno 90] Message too long
+erro ao enviar ID 8: [Errno 90] Message too long
+erro ao enviar ID 9: [Errno 90] Message too long
+erro ao enviar ID 10: [Errno 90] Message too long
+tamanho=65508 bytes
+IDs retornados: []
+IDs perdidos: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+

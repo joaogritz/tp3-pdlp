@@ -1,0 +1,4 @@
+familia=AF_INET tipo=SOCK_STREAM timeout=None
+familia=AF_INET tipo=SOCK_DGRAM timeout=None
+familia=AF_INET6 tipo=SOCK_STREAM timeout=None
+familia=AF_INET6 tipo=SOCK_DGRAM timeout=None
